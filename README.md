@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/banner.svg?v=ee39bb4" alt="𝓤𝓽𝓸 · Backend Developer" />
+<img width="100%" src="https://raw.githubusercontent.com/wjsxodid-BE/wjsxodid-BE/ee39bb48294b61f0dff4561414270ca175d9fff0/assets/banner.svg" alt="𝓤𝓽𝓸 · Backend Developer" />
 
 <br />
 <br />
