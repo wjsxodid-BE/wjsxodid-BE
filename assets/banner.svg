@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
   <defs>
-    <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0" spreadMethod="repeat">
+    <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="700" y2="700" spreadMethod="repeat">
       <stop offset="0" stop-color="#17152e"/>
       <stop offset=".25" stop-color="#653a9b"/>
       <stop offset=".5" stop-color="#9299da"/>
       <stop offset=".75" stop-color="#34518d"/>
       <stop offset="1" stop-color="#17152e"/>
-      <animateTransform attributeName="gradientTransform" type="translate" from="-1200 0" to="0 0" dur="6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-700 -700" to="0 0" dur="6s" repeatCount="indefinite"/>
     </linearGradient>
   </defs>
   <path fill="url(#sky)" d="M0 0H1200V252Q900 218 600 252T0 252Z"/>
