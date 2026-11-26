@@ -1,17 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#15172f">
-        <animate attributeName="stop-color" values="#15172f;#46336d;#202b51;#15172f" dur="14s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset=".5" stop-color="#58477e">
-        <animate attributeName="stop-color" values="#58477e;#7278b5;#74508d;#58477e" dur="14s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="1" stop-color="#9691bf">
-        <animate attributeName="stop-color" values="#9691bf;#66548c;#7c9fbd;#9691bf" dur="14s" repeatCount="indefinite"/>
-      </stop>
-      <animate attributeName="x1" values="0;.4;0" dur="18s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="1;.7;1" dur="18s" repeatCount="indefinite"/>
+    <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#17152e"/>
+      <stop offset=".25" stop-color="#653a9b"/>
+      <stop offset=".5" stop-color="#9299da"/>
+      <stop offset=".75" stop-color="#34518d"/>
+      <stop offset="1" stop-color="#17152e"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1200 0" to="0 0" dur="6s" repeatCount="indefinite"/>
     </linearGradient>
   </defs>
   <path fill="url(#sky)" d="M0 0H1200V252Q900 218 600 252T0 252Z"/>
@@ -23,3 +18,4 @@
   <text x="600" y="128" text-anchor="middle" fill="white" font-family="'Cambria Math','STIX Two Math',serif" font-size="68">𝓤𝓽𝓸</text>
   <text x="600" y="182" text-anchor="middle" fill="#f3efff" font-family="Arial,sans-serif" font-size="25" font-weight="600">Backend Developer</text>
 </svg>
+
